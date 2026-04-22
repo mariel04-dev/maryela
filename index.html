@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GlowSkin Care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>GlowSkin Care ✨</h1>
+  <nav>
+    <span id="cart-count">Cart: 0</span>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h2>Reveal Your Natural Glow</h2>
+    <p>Premium skincare for healthy, radiant skin</p>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+      Shop Now
+    </button>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+
+  <div class="product">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRfUKJNPvsLvU4g6EgWYctecoYXkUFzN_z4jHDxf-GTKUaQwbCCU38Y0w0xzNFPi07uc4C91OD2hGQ3qccYoCqkNEyHT3h0go3TrJWTm9vvfMbaDK-kNQuNVwc">
+    <h3>Gentle Cleanser</h3>
+    <p>Deep cleanse without drying</p>
+    <span>₱250</span>
+    <button onclick="addToCart('Gentle Cleanser', 250)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80">
+    <h3>Hydrating Toner</h3>
+    <p>Refresh & balance skin</p>
+    <span>₱300</span>
+    <button onclick="addToCart('Hydrating Toner', 300)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQhiqrusJDmJz6G24rFQic1UuB9LfJobg0yO4H-QIE5GCw-AOKI6-FFm_Tovjds5XbHc-J-ecbzFSSHbg57-cJR-UgEh4vwGCqlfSFL5k4">
+    <h3>Vitamin C Serum</h3>
+    <p>Brightens and evens skin tone</p>
+    <span>₱450</span>
+    <button onclick="addToCart('Vitamin C Serum', 450)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRtlQfEuk2DimuwM2j6kPW3RwI-SQAz33HkGPx3bLYZObGtKAfi2lyE1utSGgLsySlQN41jUKWMK_XJqEi9R8YQzkm7IE803zpjQ1OiNNAUY01FI8zS690QXbDT">
+    <h3>Sun Protection Cream</h3>
+    <p>SPF protection daily use</p>
+    <span>₱500</span>
+    <button onclick="addToCart('Sun Cream', 500)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- CART -->
+<section class="cart">
+  <h2>Your Cart 🛒</h2>
+  <ul id="cart-items"></ul>
+  <h3 id="total">Total: ₱0</h3>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
